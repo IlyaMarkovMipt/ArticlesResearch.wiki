@@ -3,5 +3,6 @@
 Список статей:
 
 * A Security Architecture for Computational Grids (Ian Foster, Carl Kesselman, Gene Tsudik, Steven Tuecke)
+* Resource Management for Running HPC Applications in Container Clouds (S. Herbein, A. Dusia, A. Landwehr, S. McDaniel, J. Monsalve, Yand Yang, S.R. Seelam, M. Taufer)
 
  
