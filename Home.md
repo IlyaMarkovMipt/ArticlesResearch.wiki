@@ -2,8 +2,8 @@
 
 Список статей:
 
-* A Security Architecture for Computational Grids (Ian Foster, Carl Kesselman, Gene Tsudik, Steven Tuecke)
-* Disign patterns for container based distributed systems (Brendan Burns, David Oppenheimer)
-* Resource Management for Running HPC Applications in Container Clouds (S. Herbein, A. Dusia, A. Landwehr, S. McDaniel, J. Monsalve, Yand Yang, S.R. Seelam, M. Taufer)
+* [A Security Architecture for Computational Grids (Ian Foster, Carl Kesselman, Gene Tsudik, Steven Tuecke)](https://github.com/IlyaMarkovMipt/ArticlesResearch/wiki/A-Security-Architecture-for-Computational-Grids(Example))
+*[Design patterns for container based distributed systems (Brendan Burns, David Oppenheimer)](https://github.com/IlyaMarkovMipt/ArticlesResearch/wiki/Design-patterns-for-container-based-distributed-systems)
+* [Resource Management for Running HPC Applications in Container Clouds (S. Herbein, A. Dusia, A. Landwehr, S. McDaniel, J. Monsalve, Yand Yang, S.R. Seelam, M. Taufer)](https://github.com/IlyaMarkovMipt/ArticlesResearch/wiki/Resource-Management-for-Running-HPC-Applications-in-Container-Clouds)
 
  
