@@ -29,4 +29,10 @@ cfncluster create mycluster
 #It take some time to create a cluster 
 ```
 
-Then you get the cluster master node's IP
+If you want specify the number of computing nodes, you need to add field `initial_queue_size` in file ~/.cfncluster/config. Default is 2. All nodes default are on free tier.
+All options of configuration are [here](http://cfncluster.readthedocs.io/en/latest/configuration.html?highlight=number)
+
+Then you should see the master node IP. But I was always catching SSL Errors about the connection, so I have seen the new instances in AWS console.
+Then you can connect to master node via ssh. And try to launch some job.
+
+As I've seen in [user' guide to Intel Cluster Checker](https://software.intel.com/sites/default/files/managed/ab/ff/intel-cluster-checker-users-guide.pdf), it includes some benchmarks inside. So I just have to launch it with appropriate config.
