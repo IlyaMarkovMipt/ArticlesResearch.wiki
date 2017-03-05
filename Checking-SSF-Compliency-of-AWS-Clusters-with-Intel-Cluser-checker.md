@@ -30,7 +30,7 @@ cfncluster create mycluster
 ```
 
 If you want specify the number of computing nodes, you need to add field `initial_queue_size` in file ~/.cfncluster/config. Default is 2. All nodes default are on free tier.
-All options of configuration are [here](http://cfncluster.readthedocs.io/en/latest/configuration.html?highlight=number)
+All options of configuration are [here](http://cfncluster.readthedocs.io/en/latest/configuration.html)
 
 Then you should see the master node IP. But I was always catching SSL Errors about the connection, so I have seen the new instances in AWS console.
 Then you can connect to master node via ssh. And try to launch some job.
