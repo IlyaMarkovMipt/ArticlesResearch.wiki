@@ -10,5 +10,5 @@
 
 Практика:
 
-* [Checking SSF Compliency of AWS Clusters with Intel Cluser checker](https://github.com/IlyaMarkovMipt/ArticlesResearch/wiki/Checking-SSF-Compliency-of-AWS-Clusters-with-Intel-Cluser-checker)
+* [Checking SSF Compliency of AWS Clusters with Intel Cluser checker](https://github.com/IlyaMarkovMipt/ArticlesResearch/wiki/Checking-SSF-Compliance-of-AWS-Clusters-with-Intel-Cluser-checker)
  
