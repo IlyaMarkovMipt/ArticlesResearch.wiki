@@ -29,7 +29,7 @@ Master Subnet ID []:
 2. You need also edit configuration in ~/.cfncluster/config.
     If you want specify the number of computing nodes, you need to add field `initial_queue_size`. Default is 2. All nodes default are on free tier.
    
-    You should also specify the base_os option for your copmpute nodes. I had to choose centos7, as there are only ubuntu 14.04 on aws, but cluster checker does not support it.
+    You should also specify the `base_os` option for your copmpute nodes. I had to choose centos7, as there are only ubuntu 14.04 on aws, but cluster checker does not support it.
 
 All options of configuration are [here](http://cfncluster.readthedocs.io/en/latest/configuration.html)
 
