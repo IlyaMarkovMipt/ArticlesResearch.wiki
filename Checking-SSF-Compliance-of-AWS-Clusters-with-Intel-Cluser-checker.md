@@ -39,6 +39,7 @@ cfncluster create mycluster
 #It take some time to create a cluster
 ```
 You can see the status of deployment on aws console.
+
 4. You should also correct the security group of cluster on aws console. You should open ssh ports there. It's done in order to connect from master to slaves via ssh.
 
 5. Now you can connect to master node via ssh with appropriate key.
